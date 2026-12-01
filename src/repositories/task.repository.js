@@ -1,5 +1,4 @@
 
-const { write } = require("node:fs");
 const { readJsonFile, writeJsonFile } = require("../utils/fileHandler");
 
 const findAll = () => {
