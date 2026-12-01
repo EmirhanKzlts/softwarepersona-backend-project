@@ -54,11 +54,11 @@ const createTask = async (req, res) => {
 const updateTask = async (req, res) => {
     try {
         const id = Number(req.params.id);
-        const updatedTask = await taskService.updateTask(req.body);
+        const updatedTask = await taskService.updateTask(id, req.body);
         
         return res.status(200).json(updatedTask);
     } catch (error) {
-        const statusCode = ero.statusCode || 500;
+        const statusCode = error.statusCode || 500;
 
         return res.status(statusCode).json({
             message: statusCode === 500

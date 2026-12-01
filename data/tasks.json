@@ -1,16 +1,16 @@
 [
     {
-        "title": "Login API Development",
-        "description": "Develop user authentication endpoints.",
-        "projectId": 1,
+        "title": "Authentication API Development",
+        "description": "Develop login and registration endpoints.",
+        "projectId": 3,
         "employeeIds": [
             1,
             2
         ],
-        "status": "PENDING",
-        "priority": "HIGH",
+        "status": "IN_PROGRESS",
+        "priority": "MEDIUM",
         "createdAt": "2026-12-01T15:33:00.987Z",
-        "updatedAt": "2026-12-01T15:33:00.987Z",
+        "updatedAt": "2026-12-01T15:43:08.038Z",
         "id": 1
     },
     {
