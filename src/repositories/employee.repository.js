@@ -7,7 +7,7 @@ const findAll = () => {
 
 const findByIds = async (ids) => {
     const allEmployees = await findAll();
-    return allEmployees.filter(employee => ids.include(employee.id));
+    return allEmployees.filter(employee => ids.includes(employee.id));
 };
 
 module.exports = {

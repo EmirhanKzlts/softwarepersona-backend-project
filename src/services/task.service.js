@@ -13,7 +13,7 @@ const toTaskResponse = async (task) => {
     return {
         id: task.id,
         title: task.title,
-        description: title.description,
+        description: task.description,
         project,
         employees,
         status: task.status,

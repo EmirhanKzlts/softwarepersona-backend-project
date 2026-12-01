@@ -38,8 +38,9 @@ const createTask = async (req, res) => {
     try {
         const createdTask = await taskService.createTask(req.body);
         
-        return res.status(201).json(createTask);
+        return res.status(201).json(createdTask);
     } catch (error) {
+        console.error(error);
         const statusCode = error.statusCode || 500;
 
         return res.status(statusCode).json({
