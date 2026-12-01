@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "name": "E-Commerce System",
+        "description": "E-ticaret uygulaması geliştirme projesi."
+    },
+    {
+        "id": 2,
+        "name": "CRM System",
+        "description": "Müşteri ilişkileri yönetim sistemi geliştirme projesi."
+    },
+    {
+        "id": 3,
+        "name": "Inventory Management System",
+        "description": "Stok ve envanter yönetim sistemi geliştirme projesi."
+    }
+]

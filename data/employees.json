@@ -1,0 +1,27 @@
+[
+    {
+        "id": 1,
+        "firstName": "Ahmet",
+        "lastName": "Yılmaz"
+    },
+    {
+        "id": 2,
+        "firstName": "Ayşe",
+        "lastName": "Demir"
+    },
+    {
+        "id": 3,
+        "firstName": "Mehmet",
+        "lastName": "Kaya"
+    },
+    {
+        "id": 4,
+        "firstName": "Zeynep",
+        "lastName": "Çelik"
+    },
+    {
+        "id": 5,
+        "firstName": "Burak",
+        "lastName": "Şahin"
+    }
+]
