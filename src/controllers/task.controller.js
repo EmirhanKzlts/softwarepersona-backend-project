@@ -40,7 +40,7 @@ const createTask = async (req, res) => {
         
         return res.status(201).json(createTask);
     } catch (error) {
-        const statusCode = ero.statusCode || 500;
+        const statusCode = error.statusCode || 500;
 
         return res.status(statusCode).json({
             message: statusCode === 500
