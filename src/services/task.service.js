@@ -37,7 +37,9 @@ const getTaskById = async (id) => {
     const task = await taskRepository.findById(id);
 
     if (!task) {
-        throw new Error("Task not found.");
+        const error = new Error("Task not found.");
+        error.statusCode = 404;
+        throw error;
     }
 
     return toTaskResponse(task);
@@ -55,13 +57,17 @@ const createTask = async (taskData) => {
     const project = await projectRepository.findById(projectId);
 
     if (!project) {
-        throw new Error("Project not found.");
+        const error = new Error("Project not found.");
+        error.statusCode = 404;
+        throw error;
     }
 
     const employees = await employeeRepository.findByIds(employeeIds);
 
     if (employees.length !== employeeIds.length) {
-        throw new Error("One or more employees not found.");
+        const error = new Error("One or more employees not found.");
+        error.statusCode = 404;
+        throw error;
     }
 
     const now = new Date().toISOString();
@@ -85,7 +91,9 @@ const updateTask = async (id, taskData) => {
     const task = await taskRepository.findById(id);
 
     if (!task) {
-        throw new Error("Task not found.");
+        const error = new Error("Task not found.");
+        error.statusCode = 404;
+        throw error;
     }
 
     const {
@@ -120,7 +128,9 @@ const updateTask = async (id, taskData) => {
         const project = await projectRepository.findById(projectId);
 
         if (!project) {
-            throw new Error("Project not found.");
+            const error = new Error("Project not found.");
+            error.statusCode = 404;
+            throw error;
         }
 
         updates.projectId = projectId;
@@ -135,7 +145,9 @@ const updateTask = async (id, taskData) => {
         const employees = await employeeRepository.findByIds(employeeIdsToCheck);
 
         if (employees.length !== employeeIdsToCheck.length) {
-            throw new Error("One or more employees not found.");
+            const error = new Error("One or more employees not found.");
+            error.statusCode = 404;
+            throw error;
         }
 
         const employeeIds = new Set(task.employeeIds);
@@ -155,7 +167,9 @@ const updateTask = async (id, taskData) => {
 
     const updatedTask = await taskRepository.update(id, updates);
     if (!updatedTask) {
-        throw new Error("Task not found.");
+        const error = new Error("Task not found.");
+        error.statusCode = 404;
+        throw error;
     }
 
     return toTaskResponse(updatedTask);
@@ -165,7 +179,9 @@ const deleteTask = async (id) => {
     const deleted = await taskRepository.deleteById(id);
 
     if (!deleted) {
-        throw new Error("Task not found.");
+        const error = new Error("Task not found.");
+        error.statusCode = 404;
+        throw error;
     }
 };
 
