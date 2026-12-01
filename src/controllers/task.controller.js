@@ -6,7 +6,7 @@ const getAllTasks = async (req, res) => {
         const tasks = await taskService.getAllTasks();
         return res.status(200).json(tasks);
     } catch (error) {
-        const statusCode = er.statusCode || 500;
+        const statusCode = error.statusCode || 500;
 
         return res.status(statusCode).json({
             message: statusCode === 500
@@ -24,7 +24,7 @@ const getTaskById = async (req, res) => {
 
         return res.status(200).json(task);
     } catch (error) {
-        const statusCode = er.statusCode || 500;
+        const statusCode = error.statusCode || 500;
 
         return res.status(statusCode).json({
             message: statusCode === 500
@@ -40,7 +40,6 @@ const createTask = async (req, res) => {
         
         return res.status(201).json(createdTask);
     } catch (error) {
-        console.error(error);
         const statusCode = error.statusCode || 500;
 
         return res.status(statusCode).json({
@@ -75,7 +74,7 @@ const deleteTask = async (req, res) => {
         
         return res.status(204).send();
     } catch (error) {
-        const statusCode = ero.statusCode || 500;
+        const statusCode = error.statusCode || 500;
 
         return res.status(statusCode).json({
             message: statusCode === 500
