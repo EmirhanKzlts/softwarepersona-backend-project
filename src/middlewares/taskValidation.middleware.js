@@ -71,9 +71,8 @@ const validateCreateTask = (req, res, next) => {
                 message: "Employee IDs must be an array."
             });
         }
-    }
 
-    if (!employeeIds.every(id => Number.isSafeInteger(id) && id > 0)){
+        if (!employeeIds.every(id => Number.isSafeInteger(id) && id > 0)){
         return res.status(400).json({
             message: "Employee IDs must be positive integers."
         });
@@ -83,6 +82,7 @@ const validateCreateTask = (req, res, next) => {
         return res.status(400).json({
             message: "Employee IDs must be not contain duplicates."
         });
+    }
     }
 
     if (priority !== undefined && !Object.values(Priority).includes(priority)) {
@@ -179,18 +179,18 @@ const validateUpdateTask = (req, res, next) => {
                 message: "Add employee IDs must be an array."
             });
         }
-    }
 
-    if (!addEmployeeIds.every(id => Number.isSafeInteger(id) && id > 0)) {
-        return res.status(400).json({
-            message: "Add employee IDs must be positive integers."
-        });
-    }
+        if (!addEmployeeIds.every(id => Number.isSafeInteger(id) && id > 0)) {
+            return res.status(400).json({
+                message: "Add employee IDs must be positive integers."
+            });
+        }
 
-    if (new Set(addEmployeeIds).size !== addEmployeeIds.length) {
-        return res.status(400).json({
-            message: "Add employee IDs must not contain duplicates."
-        });
+        if (new Set(addEmployeeIds).size !== addEmployeeIds.length) {
+            return res.status(400).json({
+                message: "Add employee IDs must not contain duplicates."
+            });
+        }
     }
 
     if (removeEmployeeIds !== undefined) {
@@ -199,18 +199,18 @@ const validateUpdateTask = (req, res, next) => {
                 message: "Remove employee IDs must be an array."
             });
         }
-    }
 
-    if (!removeEmployeeIds.every(id => Number.isSafeInteger(id) && id > 0)) {
-        return res.status(400).json({
-            message: "Remove employee IDs must be positive integers."
-        });
-    }
+        if (!removeEmployeeIds.every(id => Number.isSafeInteger(id) && id > 0)) {
+            return res.status(400).json({
+                message: "Remove employee IDs must be positive integers."
+            });
+        }
 
-    if (new Set(removeEmployeeIds).size !== removeEmployeeIds.length) {
-        return res.status(400).json({
-            message: "Remove employee IDs must not contain duplicates."
-        });
+        if (new Set(removeEmployeeIds).size !== removeEmployeeIds.length) {
+            return res.status(400).json({
+                message: "Remove employee IDs must not contain duplicates."
+            });
+        }
     }
 
     if (addEmployeeIds !== undefined && removeEmployeeIds !== undefined) {
