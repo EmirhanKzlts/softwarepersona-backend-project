@@ -82,11 +82,11 @@ Görev yönetimi için temel CRUD endpointleri:
 
 | HTTP Method | Endpoint | Açıklama |
 |---|---|---|
-| GET | /tasks | Tüm görevleri listeler |
-| GET | /tasks/:id | Belirli bir görevin detayını getirir |
-| POST | /tasks | Yeni görev oluşturur |
-| PUT | /tasks/:id | Görevi günceller |
-| DELETE | /tasks/:id | Görevi siler |
+| GET | /api/tasks | Tüm görevleri listeler |
+| GET | /api/tasks/:id | Belirli bir görevin detayını getirir |
+| POST | /api/tasks | Yeni görev oluşturur |
+| PUT | /api/tasks/:id | Görevi günceller |
+| DELETE | /api/tasks/:id | Görevi siler |
 
 ## Middleware Yapısı
 
