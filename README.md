@@ -85,8 +85,44 @@ Görev yönetimi için temel CRUD endpointleri:
 | GET | /api/tasks | Tüm görevleri listeler |
 | GET | /api/tasks/:id | Belirli bir görevin detayını getirir |
 | POST | /api/tasks | Yeni görev oluşturur |
-| PUT | /api/tasks/:id | Görevi günceller |
+| PATCH | /api/tasks/:id | Görevi günceller |
 | DELETE | /api/tasks/:id | Görevi siler |
+
+## Testler
+
+API endpointleri Postman üzerinden test edilmiştir.
+
+Test kapsamı:
+
+- Görev oluşturma (POST)
+- Görev listeleme (GET)
+- Görev detayını görüntüleme (GET)
+- Görev güncelleme (PATCH)
+- Görev silme (DELETE)
+
+### Postman Test Ekran Görüntüleri
+
+Testlere ait ekran görüntüleri aşağıda yer almaktadır.
+
+#### 1. Görev Oluşturma (POST)
+
+![Create Task](screenshots/Create-task.png)
+
+#### 2. Görevleri Listeleme (GET)
+
+![Get All Tasks](screenshots/Get-all-tasks.png)
+
+#### 3. Görev Detayı (GET)
+
+![Get Task By ID](screenshots/Get-task-by-id.png)
+
+#### 4. Görev Güncelleme (PATCH)
+
+![Update Task](screenshots/Update-task.png)
+
+#### 5. Görev Silme (DELETE)
+
+![Delete Task](screenshots/Delete-task.png)
 
 ## Middleware Yapısı
 
@@ -97,18 +133,6 @@ API'ye gelen isteklerin HTTP method, endpoint ve zaman damgası bilgilerini kay�
 ### Validation Middleware
 
 Görev oluşturma ve güncelleme işlemlerinde gelen verilerin doğrulanmasını sağlar. Geçersiz veya eksik veriler için uygun hata yanıtı döndürür.
-
-## Testler
-
-API endpointleri Postman kullanılarak test edilmiştir.
-
-Test edilen temel işlemler:
-
-- Görev oluşturma (POST)
-- Görev listeleme (GET)
-- Görev detayını görüntüleme (GET)
-- Görev güncelleme (PUT)
-- Görev silme (DELETE)
 
 ## Proje Yapısı
 
