@@ -118,7 +118,7 @@ Proje klasör yapısı aşağıda gösterilmiştir:
 softwarepersona-backend-project/
 ├── data
 ├── docs
-├── logs
+├── screenshots
 ├── src
     ├── constants
     ├── controllers
@@ -132,5 +132,5 @@ softwarepersona-backend-project/
 ├── package.json
 ├── package-lock.json
 ├── README.md
-└── screenshots/
+└── .gitignore
 ```
