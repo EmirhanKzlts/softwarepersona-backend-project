@@ -51,7 +51,8 @@ npm install
 
 ### 4. Ortam değişkenlerini ayarlama
 
-Proje ortam değişkenleri kullanıyorsa .env dosyasını oluşturun ve gerekli değişkenleri tanımlayın.
+Farklı bir port üzerinde çalıştırmak isterseniz .env dosyasını oluşturun ve gerekli değişkenleri tanımlayın. </br>
+Default olarak 8000 üzerinde çalışır.
 
 ### 5. Sunucuyu başlatma
 
